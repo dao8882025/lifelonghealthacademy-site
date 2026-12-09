@@ -106,6 +106,16 @@ h2{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(30px,4vw
 .join .msg{color:var(--gold-l)}
 .join .fine{color:#93a6a0}
 
+
+/* visuals */
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:100% center;border-radius:6px;display:block;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-img:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid rgba(201,168,106,.45);border-radius:6px;z-index:-1}
+.course-img{grid-column:1/-1;margin:calc(-1*clamp(24px,4vw,48px)) calc(-1*clamp(24px,4vw,48px)) 0;overflow:hidden;border-radius:6px 6px 0 0}
+.course-img img{width:100%;height:auto;aspect-ratio:21/8;object-fit:cover;display:block}
+@media (max-width:860px){.hero-in{grid-template-columns:1fr}.hero-img{max-width:520px}.hero-img:before{display:none}.hero-img img{aspect-ratio:4/3}.course-img img{aspect-ratio:16/9}}
+
 footer{background:#0f2122;color:#93a6a0;font-size:13px;padding:28px 0 36px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 footer a{color:#c4d0cb}
@@ -133,7 +143,8 @@ footer a{color:#c4d0cb}
 
 <main>
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap hero-in">
+   <div>
     <p class="eyebrow">Physician-led health education</p>
     <h1>Health that lasts <em>a lifetime.</em></h1>
     <p class="lede">Short, practical online courses on metabolic health, GLP-1 medicines and healthy aging. Every lesson is built on the research and explained in plain language, so you can make better decisions with your own doctor.</p>
@@ -142,6 +153,8 @@ footer a{color:#c4d0cb}
       <a class="btn btn-gold" href="#courses">Explore the courses <span aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href="#glp1">Join the GLP-1 waitlist</a>
     </div>
+   </div>
+   <div class="hero-img"><img src="img/hero.jpg" width="1200" height="900" alt="A smiling couple in their sixties walking together on a coastal trail at sunset" fetchpriority="high"></div>
   </div>
 </section>
 
@@ -153,6 +166,7 @@ footer a{color:#c4d0cb}
     </div>
 
     <article class="course" id="metabolic" aria-labelledby="c1">
+      <figure class="course-img"><img src="img/metabolic.jpg" width="1200" height="900" alt="A colorful whole-food meal of salmon, roasted vegetables, salad and berries" loading="lazy" decoding="async"></figure>
       <div>
         <span class="tag live">Enrolling now</span>
         <h3 id="c1">30 Days to Metabolic Health</h3>
@@ -175,6 +189,7 @@ footer a{color:#c4d0cb}
     </article>
 
     <article class="course" id="glp1" aria-labelledby="c2">
+      <figure class="course-img"><img style="object-position:center 12%" src="img/glp1.jpg" width="1200" height="900" alt="A woman lifting dumbbells in her kitchen beside a high-protein breakfast and a medication pen" loading="lazy" decoding="async"></figure>
       <div>
         <span class="tag wait">Waitlist open</span>
         <h3 id="c2">30 Days on a GLP-1</h3>
@@ -205,6 +220,7 @@ footer a{color:#c4d0cb}
     </article>
 
     <article class="course" id="orientation" aria-labelledby="c3">
+      <figure class="course-img"><img src="img/claims.jpg" width="1200" height="900" alt="A magnifying glass resting on an open research journal beside reading glasses" loading="lazy" decoding="async"></figure>
       <div>
         <span class="tag soon">Coming soon · Free</span>
         <h3 id="c3">How to Judge a Health Claim</h3>
