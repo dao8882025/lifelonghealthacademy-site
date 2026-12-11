@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lifelong Health Academy | Physician-led health courses by Robert Lufkin, MD</title>
-<meta name="description" content="Evidence-based online courses on metabolic health, GLP-1 medicines and healthy aging, taught by Robert Lufkin, MD.">
+<meta name="description" content="Evidence-based online courses on metabolic health, GLP-1 medicines, brain health and healthy aging, taught by Robert Lufkin, MD.">
 <meta property="og:title" content="Lifelong Health Academy">
 <meta property="og:description" content="Physician-led courses on metabolic health, GLP-1 medicines and healthy aging. Founded by Robert Lufkin, MD.">
 <meta property="og:type" content="website">
@@ -147,7 +147,7 @@ footer a{color:#c4d0cb}
    <div>
     <p class="eyebrow">Physician-led health education</p>
     <h1>Health that lasts <em>a lifetime.</em></h1>
-    <p class="lede">Short, practical online courses on metabolic health, GLP-1 medicines and healthy aging. Every lesson is built on the research and explained in plain language, so you can make better decisions with your own doctor.</p>
+    <p class="lede">Short, practical online courses on metabolic health, GLP-1 medicines, brain health and healthy aging. Every lesson is built on the research and explained in plain language, so you can make better decisions with your own doctor.</p>
     <p class="founder">Founded by Robert Lufkin, MD</p>
     <div class="btns">
       <a class="btn btn-gold" href="#courses">Explore the courses <span aria-hidden="true">→</span></a>
@@ -219,17 +219,32 @@ footer a{color:#c4d0cb}
       </div>
     </article>
 
-    <article class="course" id="orientation" aria-labelledby="c3">
-      <figure class="course-img"><img src="img/claims.jpg" width="1200" height="900" alt="A magnifying glass resting on an open research journal beside reading glasses" loading="lazy" decoding="async"></figure>
+    <article class="course" id="brain" aria-labelledby="c3">
+      <figure class="course-img"><img style="object-position:center 22%" src="img/brain.jpg" width="1200" height="900" alt="A smiling woman in her seventies doing a crossword puzzle at a sunny kitchen table, with tea, blueberries and walnuts" loading="lazy" decoding="async"></figure>
       <div>
-        <span class="tag soon">Coming soon · Free</span>
-        <h3 id="c3">How to Judge a Health Claim</h3>
-        <p class="sub">A free starter course on reading health headlines: mouse studies versus human results, spotting hype in 60 seconds, and why most supplements never get tested.</p>
+        <span class="tag wait">Waitlist open</span>
+        <h3 id="c3">Protect Your Brain: Alzheimer's Prevention</h3>
+        <p class="sub">Many people die with the plaques of Alzheimer's in their brains and never develop dementia. Learn what protects those brains, what the new drugs and blood tests really offer, and which risk factors you can change.</p>
+        <ul class="facts">
+          <li>Short video lessons built on the latest research</li>
+          <li>A personal brain-risk audit and a 12-week brain plan</li>
+          <li>A doctor-visit kit with the questions to ask</li>
+          <li>Evidence grades for common supplements and claims</li>
+        </ul>
       </div>
       <div class="side">
-        <p class="form-h">Want it when it opens?</p>
-        <p class="small">Join the academy list below and we'll send you the first lesson.</p>
-        <div class="btns"><a class="btn btn-line" href="#join">Join the academy list</a></div>
+        <form id="brain-form" novalidate>
+          <p class="form-h">Be first when enrollment opens.</p>
+          <p class="fine">Waitlist members hear first and get the founding-member price.</p>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="field">
+            <label class="sr" for="b-email">Email address</label>
+            <input id="b-email" name="email" type="email" required autocomplete="email" placeholder="Your email address">
+            <button class="btn btn-ink" type="submit">Join the Alzheimer's waitlist</button>
+          </div>
+          <p class="msg" id="b-msg" role="status" aria-live="polite"></p>
+          <p class="fine">No spam. Unsubscribe anytime.</p>
+        </form>
       </div>
     </article>
   </div>
@@ -257,7 +272,7 @@ footer a{color:#c4d0cb}
     <div>
       <p class="eyebrow">The academy list</p>
       <h2 id="join-h">New courses, free lessons and the research behind them.</h2>
-      <p class="d">Get the free starter course when it opens, early access to new courses, and plain-language briefings on the studies that matter.</p>
+      <p class="d">Get early access to new courses, free lessons, and plain-language briefings on the studies that matter.</p>
     </div>
     <form id="join-form" novalidate>
       <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -315,6 +330,12 @@ footer a{color:#c4d0cb}
     function(f,email){return {email:email,src:tagSrc,website:f.website.value};},
     'Join',
     "You're on the list. We'll be in touch soon.");
+
+  wire(document.getElementById('brain-form'),document.getElementById('b-msg'),
+    'https://alz-waitlist.pplx.app/port/5000/api/subscribe',
+    function(f,email){return {email:email,src:tagSrc,website:f.website.value};},
+    "Join the Alzheimer's waitlist",
+    "You're on the Alzheimer's course waitlist. Check your inbox for a welcome email.");
 })();
 </script>
 </body>
