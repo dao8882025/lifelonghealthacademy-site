@@ -326,10 +326,10 @@ footer a{color:#c4d0cb}
     "You're on the GLP-1 waitlist. Check your inbox for a welcome email.");
 
   wire(document.getElementById('join-form'),document.getElementById('j-msg'),
-    'https://lea-waitlist.pplx.app/port/5000/api/subscribe',
+    'https://alz-waitlist.pplx.app/port/5000/api/academy',
     function(f,email){return {email:email,src:tagSrc,website:f.website.value};},
     'Join',
-    "You're on the list. We'll be in touch soon.");
+    "You're on the list. Check your inbox for a welcome email.");
 
   wire(document.getElementById('brain-form'),document.getElementById('b-msg'),
     'https://alz-waitlist.pplx.app/port/5000/api/subscribe',
