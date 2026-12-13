@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lifelong Health Academy | Physician-led health courses by Robert Lufkin, MD</title>
-<meta name="description" content="Evidence-based online courses on metabolic health, GLP-1 medicines, brain health and healthy aging, taught by Robert Lufkin, MD.">
+<meta name="description" content="Evidence-based online courses on metabolic health, GLP-1 medicines, brain health, mitochondria and healthy aging, taught by Robert Lufkin, MD.">
 <meta property="og:title" content="Lifelong Health Academy">
 <meta property="og:description" content="Physician-led courses on metabolic health, GLP-1 medicines and healthy aging. Founded by Robert Lufkin, MD.">
 <meta property="og:type" content="website">
@@ -147,7 +147,7 @@ footer a{color:#c4d0cb}
    <div>
     <p class="eyebrow">Physician-led health education</p>
     <h1>Health that lasts <em>a lifetime.</em></h1>
-    <p class="lede">Short, practical online courses on metabolic health, GLP-1 medicines, brain health and healthy aging. Every lesson is built on the research and explained in plain language, so you can make better decisions with your own doctor.</p>
+    <p class="lede">Short, practical online courses on metabolic health, GLP-1 medicines, brain health, mitochondria and healthy aging. Every lesson is built on the research and explained in plain language, so you can make better decisions with your own doctor.</p>
     <p class="founder">Founded by Robert Lufkin, MD</p>
     <div class="btns">
       <a class="btn btn-gold" href="#courses">Explore the courses <span aria-hidden="true">→</span></a>
@@ -247,6 +247,35 @@ footer a{color:#c4d0cb}
         </form>
       </div>
     </article>
+
+    <article class="course" id="mito" aria-labelledby="c4">
+      <figure class="course-img"><img style="object-position:center 20%" src="img/mito.jpg" width="1200" height="900" alt="A smiling gray-haired man in his late sixties working out on a rowing machine in a sunny home gym" loading="lazy" decoding="async"></figure>
+      <div>
+        <span class="tag wait">Waitlist open</span>
+        <h3 id="c4">Power Up: The Mitochondria Course</h3>
+        <p class="sub">Your energy, muscles, brain and immune system all run on mitochondria, and they wear out with age. Learn what really keeps them working, from exercise and food to supplements and the new experimental mitochondrial transplants.</p>
+        <ul class="facts">
+          <li>Short video lessons built on the latest research</li>
+          <li>Mitochondrial transplants: what's been shown in people so far</li>
+          <li>Evidence grades for NAD+, urolithin A, CoQ10 and other supplements</li>
+          <li>Which mitochondrial tests are worth paying for</li>
+        </ul>
+      </div>
+      <div class="side">
+        <form id="mito-form" novalidate>
+          <p class="form-h">Be first when enrollment opens.</p>
+          <p class="fine">Waitlist members hear first and get the founding-member price.</p>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="field">
+            <label class="sr" for="m-email">Email address</label>
+            <input id="m-email" name="email" type="email" required autocomplete="email" placeholder="Your email address">
+            <button class="btn btn-ink" type="submit">Join the mitochondria waitlist</button>
+          </div>
+          <p class="msg" id="m-msg" role="status" aria-live="polite"></p>
+          <p class="fine">No spam. Unsubscribe anytime.</p>
+        </form>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -336,6 +365,12 @@ footer a{color:#c4d0cb}
     function(f,email){return {email:email,src:tagSrc,website:f.website.value};},
     "Join the Alzheimer's waitlist",
     "You're on the Alzheimer's course waitlist. Check your inbox for a welcome email.");
+
+  wire(document.getElementById('mito-form'),document.getElementById('m-msg'),
+    'https://mito-waitlist.pplx.app/port/5000/api/subscribe',
+    function(f,email){return {email:email,src:tagSrc,website:f.website.value};},
+    "Join the mitochondria waitlist",
+    "You're on the mitochondria course waitlist. Check your inbox for a welcome email.");
 })();
 </script>
 </body>
