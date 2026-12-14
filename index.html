@@ -132,8 +132,9 @@ h2{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(30px,4vw
 .challenge h3{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(30px,4.2vw,48px);line-height:1.08;letter-spacing:-.012em;max-width:18ch}
 .challenge .fl-sub{font-size:clamp(17px,1.7vw,19px);color:#e6ece8;max-width:60ch;margin-top:16px}
 .challenge .fl-body{color:#c4d0cb;max-width:64ch;margin-top:14px;font-size:16px}
-.fl-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);margin-top:clamp(28px,4vw,40px);align-items:start}
-.fl-steps{list-style:none;padding:0;counter-reset:fl}
+.fl-grid{display:grid;grid-template-columns:1fr;gap:clamp(24px,4vw,48px);margin-top:clamp(28px,4vw,40px);align-items:start}
+.fl-steps{list-style:none;padding:0;counter-reset:fl;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media (max-width:860px){.fl-steps{grid-template-columns:1fr;gap:0}}
 .fl-steps li{counter-increment:fl;position:relative;padding:0 0 18px 52px;color:#d9e1dc;font-size:15.5px}
 .fl-steps li:before{content:counter(fl);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;border:1px solid var(--gold-l);color:var(--gold-l);font-family:'Fraunces',Georgia,serif;font-size:17px;display:flex;align-items:center;justify-content:center}
 .fl-steps b{display:block;color:var(--paper);font-size:16.5px;margin-bottom:2px}
@@ -229,45 +230,32 @@ footer a{color:#c4d0cb}
           <a class="btn btn-ink" href="https://learn.lifelonghealthacademy.com/enroll/3957714?price_id=4935704">Enroll now <span aria-hidden="true">→</span></a>
           <a class="btn btn-line" href="https://30dayhealth.co/#curriculum">See the curriculum</a>
         </div>
-        <a class="fl-link" href="#finish-line">Or take the Finish Line Challenge: same price, and we reward you for finishing</a>
+        <a class="fl-link" href="#finish-line">Includes the Finish Line Challenge: finish in 45 days and we reward you</a>
       </div>
     </article>
 
     <section class="challenge" id="finish-line" aria-labelledby="fl-h">
-      <p class="eyebrow">New: The Finish Line Challenge</p>
+      <p class="eyebrow">Included with every enrollment</p>
       <h3 id="fl-h">Finish the course. Get paid back.</h3>
-      <p class="fl-sub">Choose the Finish Line Challenge at checkout. Complete all 30 days and pass the final quiz within 45 days, and we'll give you $60 toward your next Lifelong Health Academy course, or $40 back in cash.</p>
+      <p class="fl-sub">Every new enrollment includes the Finish Line Challenge. Complete all 30 days and pass the final quiz within 45 days, and we'll give you $60 toward your next Lifelong Health Academy course, or $40 back in cash.</p>
       <p class="fl-body">Most people who buy an online course never finish it. That's not a willpower problem. It's a design problem. Without a deadline and something on the line, day 6 turns into "I'll catch up next week." So we added both.</p>
-      <p class="fl-body">The Finish Line Challenge costs the same as the standard enrollment. The only difference is that you're making a commitment, and we reward you when you keep it. Finishing matters because the real change happens across the full 30 days. That's when the food, fasting, movement, sleep and stress habits come together, and when your Day 30 numbers show you what moved.</p>
+      <p class="fl-body">The Finish Line Challenge is included with your enrollment at no extra cost. There's nothing to sign up for. Enroll, finish, and we reward you for keeping your commitment. Finishing matters because the real change happens across the full 30 days. That's when the food, fasting, movement, sleep and stress habits come together, and when your Day 30 numbers show you what moved.</p>
 
       <div class="fl-grid">
         <div>
           <h4 class="sr">How it works</h4>
           <ol class="fl-steps">
-            <li><b>Choose the Challenge at checkout.</b>Same price: $110.</li>
+            <li><b>Enroll in the course.</b>$110. You're in the Challenge automatically.</li>
             <li><b>Finish within 45 days.</b>Complete every lesson and score 80% or higher on the final quiz. Retakes are unlimited. You get 30 days of lessons plus a 15-day cushion for real life.</li>
             <li><b>Pick your reward.</b>Take a $60 credit toward any Lifelong Health Academy course, or $40 back to your original payment method.</li>
           </ol>
         </div>
-        <table class="fl-table">
-          <caption class="sr">Standard enrollment compared with the Finish Line Challenge</caption>
-          <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Standard</th><th scope="col" class="hl">Finish Line Challenge</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Price</th><td>$110</td><td class="hl">$110</td></tr>
-            <tr><th scope="row">All 36 lessons and worksheets</th><td>Yes</td><td class="hl">Yes</td></tr>
-            <tr><th scope="row">Certificate of completion</th><td>Yes</td><td class="hl">Yes</td></tr>
-            <tr><th scope="row">30-day money-back guarantee</th><td>Yes</td><td class="hl">Yes</td></tr>
-            <tr><th scope="row">45-day finish deadline</th><td>No</td><td class="hl">Yes</td></tr>
-            <tr><th scope="row">Reward for finishing</th><td>None</td><td class="hl">$60 course credit or $40 cash</td></tr>
-          </tbody>
-        </table>
       </div>
 
       <div class="btns">
-        <a class="btn btn-gold" href="https://learn.lifelonghealthacademy.com/enroll/3957714?price_id=4957753">Take the Finish Line Challenge: $110 <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="https://learn.lifelonghealthacademy.com/enroll/3957714?price_id=4935704">Enroll in the standard course: $110</a>
+        <a class="btn btn-gold" href="https://learn.lifelonghealthacademy.com/enroll/3957714?price_id=4935704">Enroll now: $110 <span aria-hidden="true">→</span></a>
       </div>
-      <p class="note">Both options give you the same course. The reward is for completing the course, not for any health result. Open to new enrollments only. <a href="finish-line-terms.html">Read the Finish Line Challenge terms</a>.</p>
+      <p class="note">The reward is for completing the course, not for any health result. Open to new enrollments only. <a href="finish-line-terms.html">Read the Finish Line Challenge terms</a>.</p>
 
       <div class="fl-faq">
         <h4>Questions about the Challenge</h4>
@@ -275,8 +263,8 @@ footer a{color:#c4d0cb}
         <details><summary>What counts as finishing?</summary><p>Every lesson marked complete and a score of 80% or higher on the final quiz, all within 45 days of enrolling. You can retake the quiz as many times as you need.</p></details>
         <details><summary>Why is the credit worth more than the cash?</summary><p>The credit stays inside the academy, so we can afford to make it worth more. Use it on any Lifelong Health Academy course within 6 months.</p></details>
         <details><summary>What if I fall behind?</summary><p>You keep full access to the course either way. You just won't earn the reward if you finish after day 45.</p></details>
-        <details><summary>I already enrolled in the standard course. Can I switch?</summary><p>Yes, within 3 days of enrolling. Email <a href="mailto:support@lifelonghealthacademy.com">support@lifelonghealthacademy.com</a>.</p></details>
-        <details><summary>Is the money-back guarantee still included?</summary><p>Yes. Both options include the 30-day money-back guarantee. If you claim it, your Challenge ends, so it's one or the other.</p></details>
+        <details><summary>Do I need to sign up for the Challenge?</summary><p>No. Every new paid enrollment is entered automatically. Your 45 days start when you enroll.</p></details>
+        <details><summary>Is the money-back guarantee still included?</summary><p>Yes. Every enrollment includes the 30-day money-back guarantee. If you claim it, your Challenge ends, so it's one or the other.</p></details>
         <details><summary>Is this a guarantee of health results?</summary><p>No. The reward is for completing the course. This course is education, not medical advice, and it doesn't replace care from your own clinician.</p></details>
       </div>
     </section>
