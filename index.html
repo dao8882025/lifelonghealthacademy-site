@@ -355,13 +355,18 @@ footer a{color:#c4d0cb}
       </div>
       <div class="side">
         <form id="mito-form" novalidate>
-          <p class="form-h">Be first when enrollment opens.</p>
-          <p class="fine">Waitlist members hear first and get the founding-member price.</p>
+          <div class="gift">
+            <p class="gift-k">Free download</p>
+            <p class="gift-h">Power Up Starter Checklist</p>
+            <p class="gift-p">One printable page: four everyday habits that build better mitochondria (exercise, food, fasting and sleep), plus three numbers to track for 30 days.</p>
+          </div>
+          <p class="form-h">Get the free checklist now.</p>
+          <p class="fine">Join the waitlist and we'll email it to you. Waitlist members also hear first and get the founding-member price.</p>
           <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
           <div class="field">
             <label class="sr" for="m-email">Email address</label>
             <input id="m-email" name="email" type="email" required autocomplete="email" placeholder="Your email address">
-            <button class="btn btn-ink" type="submit">Join the mitochondria waitlist</button>
+            <button class="btn btn-ink" type="submit">Get the free checklist</button>
           </div>
           <p class="msg" id="m-msg" role="status" aria-live="polite"></p>
           <p class="fine">No spam. Unsubscribe anytime.</p>
@@ -461,8 +466,8 @@ footer a{color:#c4d0cb}
   wire(document.getElementById('mito-form'),document.getElementById('m-msg'),
     'https://mito-waitlist.pplx.app/port/5000/api/subscribe',
     function(f,email){return {email:email,src:tagSrc,website:f.website.value};},
-    "Join the mitochondria waitlist",
-    "You're on the mitochondria course waitlist. Check your inbox for a welcome email.");
+    "Get the free checklist",
+    "You're on the mitochondria course waitlist. Check your inbox for your free Power Up Starter Checklist.");
 })();
 </script>
 </body>
